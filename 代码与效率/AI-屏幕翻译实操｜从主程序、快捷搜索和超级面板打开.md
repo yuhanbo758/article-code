@@ -1,3 +1,7 @@
+三人聚智下载：[三人聚智：效率工具、Python 程序与插件工作台 | 三人聚智](https://www.sanrenjz.com/sanrenjz/)
+
+github 开源：[yuhanbo758/sanrenjz: 三人聚智：效率工具与 Python 程序管理，默认不含 Python 运行时，支持统一插件管理、快捷搜索及运行日志。](https://github.com/yuhanbo758/sanrenjz)
+
 面对一张英文告示，可以在三人聚智的主程序打开 AI 屏幕翻译，也可以用快捷搜索直达具体功能，或在原窗口长按右键调出超级面板。下面用同一张告示演示三条路线。
 
 ![](https://xz.sanrenjz.com/image/%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2_16%E6%AF%949_AI%20%E5%B1%8F%E5%B9%95%E7%BF%BB%E8%AF%91%E4%B8%89%E6%9D%A1%E5%85%A5%E5%8F%A3.png?imageSlim)
