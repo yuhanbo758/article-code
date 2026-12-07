@@ -1,3 +1,5 @@
+bili 视频：[本地笔记中心实操｜分屏写 Markdown，顺手记便签_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1ZVkRzgEpU/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+
 三人聚智下载：[三人聚智：效率工具、Python 程序与插件工作台 | 三人聚智](https://www.sanrenjz.com/sanrenjz/)
 
 github 开源：[yuhanbo758/sanrenjz: 三人聚智：效率工具与 Python 程序管理，默认不含 Python 运行时，支持统一插件管理、快捷搜索及运行日志。](https://github.com/yuhanbo758/sanrenjz)
