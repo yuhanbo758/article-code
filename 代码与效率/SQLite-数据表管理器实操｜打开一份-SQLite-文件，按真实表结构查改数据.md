@@ -1,3 +1,5 @@
+[SQLite 数据表管理器实操｜打开一份 SQLite 文件，按真实表结构查改数据_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1C1CMzdECn/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+
 三人聚智下载：[三人聚智：效率工具、Python 程序与插件工作台 | 三人聚智](https://www.sanrenjz.com/sanrenjz/)
 
 github 开源：[yuhanbo758/sanrenjz: 三人聚智：效率工具与 Python 程序管理，默认不含 Python 运行时，支持统一插件管理、快捷搜索及运行日志。](https://github.com/yuhanbo758/sanrenjz)
@@ -39,6 +41,4 @@ github 开源：[yuhanbo758/sanrenjz: 三人聚智：效率工具与 Python 程�
 在示例库里故意保留一个旧表单，将页数改成 77，同时用另一个 SQLite 连接把数据库中的值更新为 78。旧表单保存时会提示记录已被修改、删除或无法唯一定位，并要求刷新。关闭旧表单后点击「刷新数据表」，界面读回 78。
 
 ![](https://xz.sanrenjz.com/image/%E6%B5%81%E7%A8%8B%E5%9B%BE-%E6%93%8D%E4%BD%9C%E5%9B%9E%E9%A1%BE.png?imageSlim)
-
-[
 
