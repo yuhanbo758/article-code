@@ -2,7 +2,7 @@ OpenCode AI助手是一款将 OpenCode CLI 深度集成到 Obsidian 的插件，
 
 该插件采用 TypeScript 开发，基于 Obsidian Plugin API 构建，通过 HTTP REST API 与 SSE（Server-Sent Events）与 OpenCode CLI 后端通信，实现了流式对话、工具调用状态同步、会话管理等高级功能。同时，插件内置了完整的 BM25 搜索引擎，支持中文和英文关键词检索，为知识库问答提供了精准的本地搜索能力。
 
-安装前先试聊（1.3.9）：桌面 Obsidian 需要另装并配置本机 OpenCode CLI。「OpenCode 服务地址」在此版本只取本机端口（默认 8091），不能直接连接远程网址。普通聊天无需购买插件激活码，可先在临时库测试一条消息；模型费用按所选供应商规则另计。详见 [1.3.9 安装说明](https://github.com/yuhanbo758/obsidian-yuhanbo-opencode/blob/1.3.9/README.md#L17)。
+安装前先试聊（1.3.9）：桌面 Obsidian 需要另装并配置本机 OpenCode CLI。此版本使用 OpenCode V1 的服务接口，不要把官网现在的 V2 安装方式当成兼容替代。如果终端能找到兼容的 CLI、但 Obsidian 找不到，请在「OpenCode 安装目录」填写可执行文件所在的文件夹，不是可执行文件本身。「OpenCode 服务地址」在此版本只取本机端口（默认 8091），不能直接连接远程网址。普通聊天无需购买插件激活码，可先在临时库测试一条消息；模型费用按所选供应商规则另计。详见 [1.3.9 安装说明](https://github.com/yuhanbo758/obsidian-yuhanbo-opencode/blob/1.3.9/README.md#L17)。
 
 bili 视频1：[obsidian插件-yuhanbo-opencode：OpenCode 个人AI助手_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1ZndVBrEU6/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
 
