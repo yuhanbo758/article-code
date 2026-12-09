@@ -2,6 +2,8 @@ bili 视频 1：[小白Python工具：余汉波程序控制工具_哔哩哔哩_b
 
 bili视频 2：[小白也能使用的python工具，开箱即用量化程序，内含QMT通达信监控交易_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1HJp8zhEyE/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
 
+bili 视频3：[小白Python工具使用说明2：三人聚智-Python程序管理工具_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1TwVR6qEZt/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+
 版本下载：[三人聚智-余汉波 - sanrenjz](https://www.sanrenjz.com/sanrenjz/)
 
 开源地址：[yuhanbo758/yuhanbopy-app: 三人聚智-Python程序管理工具](https://github.com/yuhanbo758/yuhanbopy-app)
@@ -58,7 +60,7 @@ bili视频 2：[小白也能使用的python工具，开箱即用量化程序，�
 该程序共提供三个版本，分别命名为：yuhanbopy-xl、yuhanbopy-lh 和 yuhanbopy-mini。其中 yuhanbopy-lh 在 github 的进行开源，地址 [yuhanbo758/yuhanbopy-app: 三人聚智-余汉波程序控制工具](https://github.com/yuhanbo758/yuhanbopy-app)，基于 MIT 许可证发布。
 
 * 夸克网盘：[三人聚智-余汉波程序控制工具](https://pan.quark.cn/s/b13845a1c589)
-* 付费下载：[三人聚智-余汉波程序控制工具使用说明 | 三人聚智-余汉波程序小店](https://jy.sanrenjz.com/buy/2)
+* 程序小店：[独立 Python 程序控制工具商品详情](https://shop.sanrenjz.com/python/%E4%B8%89%E4%BA%BA%E8%81%9A%E6%99%BA-%E4%BD%99%E6%B1%89%E6%B3%A2%E7%A8%8B%E5%BA%8F%E6%8E%A7%E5%88%B6%E5%B7%A5%E5%85%B7)
 1. yuhanbopy-xl：有嵌入版 python，无需另外安装 python，适用于电脑小白，下载解压直接使用，效率优先。
 1. yuhanbopy-lh：在 yuhanbopy-xl 基础上，植入了 mini QMT 的库 xquant，主要对象是需要小 QMT 量化交易的小白，可以直接加载运行个人提供“通达信与 QMT 结合下单”的 tdx3 程序。
 1. yuhanbopy-mini：yuhanbopy-xl 的 mini 版，没有嵌入版 python，安装后首次启动时，系统会要求选择 Python 解释器（.exe 文件）
@@ -122,6 +124,8 @@ bili视频 2：[小白也能使用的python工具，开箱即用量化程序，�
 1. 配置并验证 GitHub Actions 的自动打包流程（多平台与命名规范）；
 1. 修复后台进程与缓存相关 bug；
 1. 最后做前端 UI 调整与发布资产清理。
+![小白Python工具使用说明：三人聚智-Python程序管理工具](附件/AI图片/小白Python工具使用说明：Python 程序管理工具-16x9.png)
+
 ## 项目仓库 README 要点
 
 以下内容为仓库 yuhanbopy-app README 的精要摘录，便于在本说明文档中快速参考：
@@ -130,7 +134,7 @@ bili视频 2：[小白也能使用的python工具，开箱即用量化程序，�
 * 技术栈：Electron、electron-builder、electron-updater、Node.js、内嵌 Python 3.12.8、adm-zip、@electron/remote、xtquant 等。
 * 系统要求：Windows x64（64 位）；运行时已内嵌 Python，无需额外安装 Python（针对 yuhanbopy-xl/lh 版本）。
 * 快速上手：
-1. 从 Releases 页面下载已封装的安装包或便携版；
+1. 从 Releases 页面下载已封装的安装包或便携版。Windows 便携版 v2.3.0 迁移时，不要只复制 EXE：同时备份旁边的 plugins、plugin-configs（或自选配置目录）；应用设置另存在用户数据目录。
 1. 开发环境：git clone → npm install → npm start；
 1. 构建安装包：示例 npm run build-win，产物输出到 dist/。
 * 目录结构要点：主程序文件（main.js、index.html、log.html），插件放到 app/software/，内嵌 Python 放在 python/python-3.12.8-embed-amd64/。
@@ -197,6 +201,10 @@ bili视频 2：[小白也能使用的python工具，开箱即用量化程序，�
 
 * 功能: 腾讯云对象存储文件下载工具
 * 使用方法:
+1. 在输入框中粘贴文件下载地址
+1. 点击下载按钮开始下载
+1. 文件将保存到 app/software/ 目录
+1. ZIP 文件会自动解压
 ### 8.3 量化交易系统
 
 ### 同花顺板块自动交易系统
@@ -205,6 +213,11 @@ bili视频 2：[小白也能使用的python工具，开箱即用量化程序，�
 
 * 功能: 基于同花顺板块的自动交易系统，支持股票和可转债的自动买卖
 * 主要特点:
+1. 自动监控同花顺自定义板块变化
+1. 根据板块内容自动买入或卖出股票
+1. 支持设置交易间隔、单笔金额和总金额
+1. 支持多种委托方式和价格调整
+1. 实时日志显示交易状态
 ### 通达信板块自动交易系统 4.0
 
 [程序小店 - 小QMT-（加密）QMT与通达信结合 4.0：监测交易系统，通达信公式自动交易系统](https://shop.sanrenjz.com/python/%E5%B0%8FQMT-%EF%BC%88%E5%8A%A0%E5%AF%86%EF%BC%89QMT%E4%B8%8E%E9%80%9A%E8%BE%BE%E4%BF%A1%E7%BB%93%E5%90%88-4.0%EF%BC%9A%E7%9B%91%E6%B5%8B%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F%EF%BC%8C%E9%80%9A%E8%BE%BE%E4%BF%A1%E5%85%AC%E5%BC%8F%E8%87%AA%E5%8A%A8%E4%BA%A4%E6%98%93%E7%B3%BB%E7%BB%9F)
