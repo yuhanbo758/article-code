@@ -1,3 +1,9 @@
+[AI Git 助手实操｜读取 Git 变更，逐项生成提交和发布文案_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV118CozcE5q/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+
+三人聚智下载：[三人聚智：效率工具、Python 程序与插件工作台 | 三人聚智](https://www.sanrenjz.com/sanrenjz/)
+
+github 开源：[yuhanbo758/sanrenjz: 三人聚智：效率工具与 Python 程序管理，默认不含 Python 运行时，支持统一插件管理、快捷搜索及运行日志。](https://github.com/yuhanbo758/sanrenjz)
+
 工具先读左侧的 Git 差异或历史，再按任务生成可复制的草稿。本例使用独立的图书交换日样例仓库，包含三条演示提交、一个标签、一份已暂存改动和一份未暂存改动。
 
 ![](https://xz.sanrenjz.com/image/%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2_16%E6%AF%949_AI%20Git%20%E5%8A%A9%E6%89%8B.png?imageSlim)
