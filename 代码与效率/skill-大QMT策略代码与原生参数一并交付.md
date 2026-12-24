@@ -1,10 +1,12 @@
-程序小店：[程序小店 - 大QMT策略代码与原生参数一并交付-产品文档](https://shop.sanrenjz.com/python/%E5%A4%A7QMT%E7%AD%96%E7%95%A5%E4%BB%A3%E7%A0%81%E4%B8%8E%E5%8E%9F%E7%94%9F%E5%8F%82%E6%95%B0%E4%B8%80%E5%B9%B6%E4%BA%A4%E4%BB%98-%E4%BA%A7%E5%93%81%E6%96%87%E6%A1%A3)
-
-旧版操作视频（界面和版本以本文为准）[skill-大QMT策略代码与原生参数一并交付_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1KJnS6KEKW/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+大 QMT 代码助手 1.3.0 默认面向内置 Python 3.12。用 WorkBuddy 生成只读快照示例，核对原生参数 XML 和 GBK 源码，再按模型类型部署和排查加载问题。
 
 在大 QMT 里做一个行情提醒，怎么让用户直接在模型界面换股票？先把证券池和数量上限写进参数布局，再让 Python 从同名变量里读取。改完界面却仍在查原来的股票时，就从这两个文件查起。
 
-本文按 bigqmt-helper 1.3.0 更新。默认面向大 QMT 和 iQuant 内置 Python 3.12，保留 3.6 归档供明确指定的旧环境使用。下面沿用原来的 WorkBuddy 导入示例，并补充新版实测、部署步骤和故障定位方法。
+本教程也适用于 iQuant 的内置模型。明确要求旧版时，bigqmt-helper 会改用 Python 3.6 归档。
+
+程序小店：[程序小店 - 大QMT策略代码与原生参数一并交付-产品文档](https://shop.sanrenjz.com/python/%E5%A4%A7QMT%E7%AD%96%E7%95%A5%E4%BB%A3%E7%A0%81%E4%B8%8E%E5%8E%9F%E7%94%9F%E5%8F%82%E6%95%B0%E4%B8%80%E5%B9%B6%E4%BA%A4%E4%BB%98-%E4%BA%A7%E5%93%81%E6%96%87%E6%A1%A3)
+
+旧版操作视频（界面和版本以本文为准）[skill-大QMT策略代码与原生参数一并交付_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1KJnS6KEKW/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
 
 ## 它能帮你完成哪些工作
 
