@@ -6,7 +6,9 @@
 
 程序小店：[程序小店 - 大QMT策略代码与原生参数一并交付-产品文档](https://shop.sanrenjz.com/python/%E5%A4%A7QMT%E7%AD%96%E7%95%A5%E4%BB%A3%E7%A0%81%E4%B8%8E%E5%8E%9F%E7%94%9F%E5%8F%82%E6%95%B0%E4%B8%80%E5%B9%B6%E4%BA%A4%E4%BB%98-%E4%BA%A7%E5%93%81%E6%96%87%E6%A1%A3)
 
-旧版操作视频（界面和版本以本文为准）[skill-大QMT策略代码与原生参数一并交付_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1KJnS6KEKW/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+最新版本视频（1.3.0） [大QMT代码助手](https://www.bilibili.com/video/BV1BzSxzLEMe/)
+
+上一版本视频（界面和版本以本文为准） [大QMT策略代码与原生参数一并交付](https://www.bilibili.com/video/BV1KJnS6KEKW/)
 
 ## 它能帮你完成哪些工作
 
