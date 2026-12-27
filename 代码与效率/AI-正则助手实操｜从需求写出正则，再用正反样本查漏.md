@@ -1,3 +1,5 @@
+[AI 正则助手实操｜从需求写出正则，再用正反样本查漏_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1512jzzEVu/?vd_source=247ac77d4ae7339ea06d0fec09aa8f70)
+
 ![](https://xz.sanrenjz.com/image/%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2_16%E6%AF%949_AI%20%E6%AD%A3%E5%88%99%E5%8A%A9%E6%89%8B.png?imageSlim)
 
 从文件名、日志或批量文本里提取一个固定编号时，正则通常很短。真正费时间的是发现它多匹配了一行、少提取了一个字段，或者把前导零去掉了。这里用六条虚构的书目记录演示怎样在三人聚智里逐项核对。
